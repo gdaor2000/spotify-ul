@@ -1,0 +1,3 @@
+PL_1:jogging:MUS_1:MUS_2
+PL_2:estudar:MUS_1
+PL_3:estudo:MUS_1:MUS_2

@@ -1,0 +1,5 @@
+Batman:robin:88087:Igor Correia:a88087@iscte.iul.pt:IGE
+Flash:ze:88066:Joao Gordo:a88066@iscte.iul.pt:IGE
+Mulher Maravilha:eee:88730:Guilherme Raimundo:a88730@iscte.iul.pt:ETI
+Batman:robin:88087:Igor Correia:a88087@iscte.iul.pt:IGE:PL_1
+Batman:robin:88087:Igor Correia:a88087@iscte.iul.pt:IGE Batman:robin:88087:Igor Correia:a88087@iscte.iul.pt:IGE:PL_1:PL_1

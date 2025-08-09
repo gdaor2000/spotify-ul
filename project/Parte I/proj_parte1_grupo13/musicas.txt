@@ -1,0 +1,3 @@
+MUS_0:Estou alem:Antonio:4:1983:rock&roll
+MUS_1:Ai se ele cai:Xutos e Pontapes:3:1975:rock&roll
+MUS_2:Like a prayer:Madonna:4:1962:pop
